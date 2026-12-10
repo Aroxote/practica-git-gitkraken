@@ -1,0 +1,6 @@
+git init	Ir a File > Init Repo (o pulsar Init en la pestaña Repository Management), elegir la ruta del repositorio (y opcionalmente .gitignore o licencia) y hacer clic en Create Repository.
+git status	Seleccionar el nodo //WIP (Work in Progress) en la parte superior del Commit Graph para ver en el Commit Panel los archivos modificados, sin preparar (unstaged) o preparados (staged) y la rama activa.
+git add	En el Commit Panel (tras seleccionar //WIP), pasar el cursor sobre un archivo y pulsar el botón/casilla para prepararlo (stage), o usar Stage All Changes (atajo Ctrl/Cmd + Shift + S) para preparar todos los cambios.
+git commit	Con los cambios preparados en el Commit Panel, escribir el mensaje en el cuadro de texto y pulsar Commit (o usar el atajo Ctrl/Cmd + Enter).
+git log	Consultar el Commit Graph central (la vista principal del historial de commits y ramas), donde puedes hacer clic en cada commit para ver sus detalles y cambios.
+git push	Pulsar el botón Push en la barra superior, hacer clic derecho sobre la rama y elegir Push, o arrastrar y soltar la rama local sobre la rama remota en el grafo o panel izquierdo.
